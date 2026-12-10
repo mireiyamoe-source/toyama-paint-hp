@@ -225,3 +225,13 @@
   .worker-photos { gap: 12px; }
   .worker-photo-item { width: 100px; height: 100px; }
 }
+
+/* ===== FV B案 スマホ（2026-12-10） ===== */
+@media (max-width: 768px) {
+  .hero-b-catch { right: 20px; top: 46px; font-size: 30px; letter-spacing: .12em; }
+  .hero-b-bottom { left: 20px; right: 20px; bottom: 74px; max-width: none; }
+  .hero-b-lead { font-size: 14px; line-height: 1.8; margin-bottom: 16px; }
+  .hero-b-btns { gap: 8px; }
+  .hero-b-btn { flex: 1; padding: 13px 0; font-size: 14px; }
+  .hero-b-note { font-size: 12px; margin-top: 10px; }
+}

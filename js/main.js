@@ -74,7 +74,7 @@ function initContactForm() {
   form.addEventListener('submit', (e) => {
     e.preventDefault();
     if (!submitBtn.classList.contains('active')) return;
-    alert('お問い合わせありがとうございます。\n担当者よりご連絡いたします。');
+    alert('※これはデモサイトのため、実際には送信されません。\n本番では、この内容がお店にメールで届きます。');
     form.reset();
     checkForm();
   });
